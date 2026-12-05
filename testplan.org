@@ -415,7 +415,7 @@ m m m
 . . .
 #+end_src
 
-The T is is colored magenta and spawns upside down in a 3x3 matrix.
+The T is colored magenta and spawns upside down in a 3x3 matrix.
 
 ** DONE [7/7] introduce (simplified) super rotation system
 
