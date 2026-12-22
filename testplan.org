@@ -425,7 +425,7 @@ o o o
 m m m
 . . .
 = T : The T Tetramino
-: The T is is colored magenta and spawns upside down in a 3x3 matrix.
+: The T is colored magenta and spawns upside down in a 3x3 matrix.
 #+end_src
 
 ** DONE [7/7] introduce (simplified) super rotation system
